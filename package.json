@@ -1,0 +1,14 @@
+{
+  "name": "team-memory-by-ascnd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Team Memory by Ascnd — root package for Convex tooling",
+  "scripts": {
+    "convex:dev": "npx convex dev",
+    "convex:deploy": "npx convex deploy",
+    "convex:seed": "npx convex run seed:seedAll"
+  },
+  "dependencies": {
+    "convex": "^1.21.0"
+  }
+}

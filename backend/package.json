@@ -1,0 +1,20 @@
+{
+  "name": "team-memory-backend",
+  "version": "1.0.0",
+  "description": "Team Memory by Ascnd — messaging bot backend",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "convex": "^1.21.0",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.2",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
